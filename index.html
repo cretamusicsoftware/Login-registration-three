@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- Defines the document type as HTML5 -->
+<html lang="en">
+  <head>
+    <!-- Sets character encoding to UTF-8 -->
+    <meta charset="UTF-8" />
+    <!-- Ensures compatibility with older Internet Explorer versions -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Enables responsive design for different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Page title displayed in the browser tab -->
+    <title>Login & Signup Form</title>
+    <!-- Links external CSS file for styling -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Wrapper section that contains both signup and login forms -->
+    <section class="wrapper">
+      <!-- Signup form container -->
+      <div class="form signup">
+        <!-- Header used as a toggle to switch forms -->
+        <header>Signup</header>
+        <form action="#">
+          <!-- Input field for full name -->
+          <input type="text" placeholder="Full name" required />
+          <!-- Input field for email address -->
+          <input type="text" placeholder="Email address" required />
+          <!-- Input field for password -->
+          <input type="password" placeholder="Password" required />
+          <!-- Checkbox for accepting terms and conditions -->
+          <div class="checkbox">
+            <input type="checkbox" id="signupCheck" />
+            <label for="signupCheck">I accept all terms & conditions</label>
+          </div>
+          <!-- Submit button for signup -->
+          <input type="submit" value="Signup" />
+        </form>
+      </div>
+
+      <!-- Login form container -->
+      <div class="form login">
+        <!-- Header used as a toggle to switch forms -->
+        <header>Login</header>
+        <form action="#">
+          <!-- Input field for email address -->
+          <input type="text" placeholder="Email address" required />
+          <!-- Input field for password -->
+          <input type="password" placeholder="Password" required />
+          <!-- Forgot password link -->
+          <a href="#">Forgot password?</a>
+          <!-- Submit button for login -->
+          <input type="submit" value="Login" />
+        </form>
+      </div>
+
+      <!-- Inline JavaScript for toggling between login and signup forms -->
+      <script src="script.js"></script>
+    </section>
+  </body>
+</html>
